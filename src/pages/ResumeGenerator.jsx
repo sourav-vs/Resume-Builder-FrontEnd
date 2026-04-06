@@ -1,0 +1,39 @@
+import React from 'react'
+import { IoDocumentText } from "react-icons/io5";
+import { IoDownload } from "react-icons/io5";
+import { Link } from 'react-router-dom';
+
+function ResumeGenerator() {
+  return (
+    <div className='container-fluid'>
+      <h2 className='text-center' style={{marginTop:'90px'}}>Create a job winning resume in minutes</h2>
+      <div className="row mt-5"style={{height:"50vh"}}>
+        <div className="col-md-6">
+          <div className='border rounded shadow mx-5 d-flex align-items-center justify-content-center flex-column'style={{height:"250px"}}>
+            <IoDocumentText  className='text-primary fs-1 mb-5'/>
+            <h4>Add Your Information</h4>
+            <p>Add pre-written examples to each section</p>
+            <h5>Step 1</h5>
+          </div>
+        </div>
+        <div className="col-md-6">
+           <div className='border rounded shadow mx-5 d-flex align-items-center justify-content-center flex-column'style={{height:"250px"}}>
+            <IoDownload   className='text-danger fs-1 mb-5'/>
+            <h4>Download Your Resume</h4>
+            <p>Download and start applying</p>
+            <h5>Step 2</h5>
+          </div>
+        </div>
+      </div>
+    <div className='text-center mb-5'>
+        <Link to={'/form'}>
+          <button className=' btn btn-dark text-light'>
+            LET'S START
+          </button>
+        </Link>
+    </div>
+    </div>
+  )
+}
+
+export default ResumeGenerator
